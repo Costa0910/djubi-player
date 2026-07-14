@@ -1,514 +1,100 @@
 <!doctype html>
 <html lang="en-US">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Djubi Player - Lightning-Fast IPTV for Apple</title>
-    <meta name="description" content="Experience IPTV like never before. Djubi Player is the lightning-fast, native solution for your Mac, iPhone, and iPad. Handle 50,000+ channels with ease." />
-    <meta name="theme-color" content="#000000" />
-    <meta property="og:title" content="Djubi Player - Native IPTV for Apple" />
-    <meta property="og:description" content="Lightning-fast, native IPTV player for macOS, iPhone, and iPad." />
-    <meta property="og:type" content="website" />
-    <link rel="icon" href="public/logo.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/css/styles.css" />
-  </head>
-  <body>
-    <!-- Gradient Background -->
-    <div class="gradient-bg" aria-hidden="true">
-      <div class="gradient-orb gradient-orb-1"></div>
-      <div class="gradient-orb gradient-orb-2"></div>
-    </div>
-
-    <!-- Navigation -->
-    <header class="floating-header">
-      <div class="top-alert">
-        <div class="container">
-          <p data-lang="en_US">Join our TestFlight group to test the latest features! <a href="https://testflight.apple.com/join/UTPxwhjm" target="_blank">Join now &rarr;</a></p>
-          <p data-lang="pt_PT">Junte-se ao nosso grupo TestFlight para testar as últimas funcionalidades! <a href="https://testflight.apple.com/join/UTPxwhjm" target="_blank">Aderir agora &rarr;</a></p>
-        </div>
-      </div>
-      <div class="nav-island">
-        <div class="nav-core">
-          <a class="brand" href="index.html">
-            <img src="public/logo.svg" alt="Djubi" class="brand-logo" />
-            <h1 data-i18n="brandName"></h1>
-          </a>
-
-          <nav class="nav-links">
-            <a class="active" href="index.html" data-i18n="navHome"></a>
-            <a href="screenshots.html" data-i18n="navScreenshots"></a>
-            <a href="downloads.html" data-i18n="navDownloads"></a>
-            <a href="web.html" data-i18n="navWeb"></a>
-            <div class="nav-item-dropdown">
-              <div class="dropdown-trigger">
-                <span data-i18n="navResources"></span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-              </div>
-              <div class="dropdown-menu">
-                <a href="support.html" data-i18n="navSupport"></a>
-                <a href="faq.html" data-i18n="navFaq"></a>
-                <a href="privacy.html" data-i18n="navPrivacy"></a>
-                <a href="terms.html" data-i18n="navTerms"></a>
-                <a href="about.html" data-i18n="navAbout"></a>
-              </div>
-            </div>
-          </nav>
-
-          <div class="header-actions">
-            <div class="lang-switch" aria-label="Language selector">
-              <button data-locale="en_US">EN</button>
-              <button data-locale="pt_PT">PT</button>
-            </div>
-            <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">
-              <span></span><span></span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <!-- Mobile Menu -->
-    <div id="mobileOverlay" class="mobile-overlay">
-      <div class="mobile-menu">
-        <nav class="mobile-menu-links">
-          <a class="active" href="index.html" data-i18n="navHome"></a>
-          <a href="screenshots.html" data-i18n="navScreenshots"></a>
-          <a href="downloads.html" data-i18n="navDownloads"></a>
-          <a href="web.html" data-i18n="navWeb"></a>
-          <a href="faq.html" data-i18n="navFaq"></a>
-          <a href="privacy.html" data-i18n="navPrivacy"></a>
-          <a href="terms.html" data-i18n="navTerms"></a>
-          <a href="about.html" data-i18n="navAbout"></a>
-          <a href="support.html" data-i18n="navSupport"></a>
-        </nav>
-      </div>
-    </div>
-
-    <main>
-      <!-- Hero Section -->
-      <section class="hero">
-        <div class="hero-content" data-reveal>
-          <h2>
-            <span data-lang="en_US">IPTV that feels <span class="hero-highlight">native.</span></span>
-            <span data-lang="pt_PT">IPTV com experiência <span class="hero-highlight">nativa.</span></span>
-          </h2>
-          
-          <p data-lang="en_US">
-            Lightning-fast playback with 120fps scrolling through 50,000+ channels. Multi-view, EPG, recording, and iCloud sync. The ultimate streaming experience for Apple users.
-          </p>
-          <p data-lang="pt_PT">
-            Reprodução ultra-rápida com scroll a 120fps em 50.000+ canais. Multi-view, EPG, gravação e sincronização iCloud. A experiência de streaming definitiva para utilizadores Apple.
-          </p>
-
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Djubi Player — Native IPTV for iPhone, iPad, Mac & Apple TV</title>
+  <meta name="description" content="Djubi is a native IPTV player for iPhone, iPad, Mac, and Apple TV with large-playlist support, EPG, Multi-View, recording, iCloud sync, and AirPlay." />
+  <meta name="theme-color" content="#09090c" />
+  <meta property="og:title" content="Djubi Player — Native IPTV across Apple devices" />
+  <meta property="og:description" content="Your playlists, beautifully at home on iPhone, iPad, Mac, and Apple TV." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://djubi.app/" />
+  <meta property="og:image" content="https://djubi.app/assets/screenshots/tvos/en-US/01-player.png" />
+  <meta property="og:image:alt" content="Djubi Player running on Apple TV" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://djubi.app/" />
+  <link rel="icon" href="public/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Djubi Player","applicationCategory":"MultimediaApplication","operatingSystem":"iOS 17.6 or later, iPadOS 17.6 or later, macOS 14 or later, tvOS 17 or later","url":"https://djubi.app/","downloadUrl":"https://apps.apple.com/app/djubi-player-iptv-m3u/id6763816344","softwareVersion":"1.2.1","description":"Native IPTV player for iPhone, iPad, Mac, and Apple TV. Users provide their own authorized content sources."}</script>
+</head>
+<body data-title-en="Djubi Player — Native IPTV for iPhone, iPad, Mac & Apple TV" data-title-pt="Djubi Player — IPTV nativo para iPhone, iPad, Mac e Apple TV" data-description-en="Djubi is a native IPTV player for iPhone, iPad, Mac, and Apple TV with large-playlist support, EPG, Multi-View, recording, iCloud sync, and AirPlay." data-description-pt="O Djubi é um leitor IPTV nativo para iPhone, iPad, Mac e Apple TV, com suporte para playlists grandes, EPG, Multi-View, gravação, iCloud e AirPlay.">
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow" data-lang="en_US">Native on every screen</span>
+          <span class="eyebrow" data-lang="pt_PT">Nativo em todos os ecrãs</span>
+          <h1 data-lang="en_US">Your IPTV.<br /><em>At home on Apple.</em></h1>
+          <h1 data-lang="pt_PT">O seu IPTV.<br /><em>Nos dispositivos Apple.</em></h1>
+          <p class="lead" data-lang="en_US">One focused, native experience for iPhone, iPad, Mac, and now Apple TV—built around your playlists, your guide, and your viewing habits.</p>
+          <p class="lead" data-lang="pt_PT">Uma experiência nativa e cuidada para iPhone, iPad, Mac e agora Apple TV — desenvolvida a pensar nas suas playlists, no seu guia e nos seus hábitos.</p>
           <div class="hero-actions">
-            <a class="btn accent" href="downloads.html">
-              <span data-i18n="ctaDownload"></span>
-              <span class="btn-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-              </span>
-            </a>
-            <a class="btn secondary" href="screenshots.html">
-              <span data-i18n="ctaScreens"></span>
-              <span class="btn-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="5" y1="12" x2="19" y2="12"/>
-                  <polyline points="12 5 19 12 12 19"/>
-                </svg>
-              </span>
-            </a>
+            <a class="button accent" href="https://apps.apple.com/app/djubi-player-iptv-m3u/id6763816344" target="_blank" rel="noopener"><span data-lang="en_US">Download on the App Store</span><span data-lang="pt_PT">Descarregar na App Store</span> <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://testflight.apple.com/join/UTPxwhjm" target="_blank" rel="noopener"><span data-lang="en_US">Try Apple TV beta</span><span data-lang="pt_PT">Testar a beta para Apple TV</span></a>
+          </div>
+          <div class="platform-row" aria-label="Supported platforms">
+            <span class="platform-pill">iPhone</span><span class="platform-pill">iPad</span><span class="platform-pill">Mac</span><span class="platform-pill">Apple TV</span>
           </div>
         </div>
-
-        <!-- Integrated App Showcase -->
-        <div class="hero-showcase" data-reveal data-reveal-delay="200">
-          <div style="display: flex; align-items: flex-end; gap: var(--space-xl); justify-content: center;">
-            <!-- Phone -->
-            <div class="integrated-window-phone" style="transform: rotate(-5deg) translateX(20px); z-index: 5;">
-              <div class="window-content">
-                <img src="assets/screenshots/iphone/player-en.png" data-src-en="assets/screenshots/iphone/player-en.png" data-src-pt="assets/screenshots/iphone/player-pt.png" alt="Djubi Player iPhone" />
-              </div>
-            </div>
-            
-            <!-- Mac -->
-            <div class="integrated-app-window" style="flex: 1; max-width: 800px; z-index: 10;">
-              <div class="window-chrome">
-                <div class="window-dots">
-                  <span class="dot red"></span>
-                  <span class="dot yellow"></span>
-                  <span class="dot green"></span>
-                </div>
-                <div class="window-title">Djubi Player</div>
-              </div>
-              <div class="window-content">
-                <img src="assets/screenshots/mac/player-en.png" data-src-en="assets/screenshots/mac/player-en.png" data-src-pt="assets/screenshots/mac/player-pt.png" alt="Djubi Player Mac" />
-              </div>
-            </div>
-
-            <!-- Tablet/iPad -->
-            <div class="integrated-window-tablet" style="width: 300px; transform: rotate(5deg) translateX(-20px); z-index: 5;">
-              <div class="window-content">
-                <img src="assets/screenshots/ipad/player-en.png" data-src-en="assets/screenshots/ipad/player-en.png" data-src-pt="assets/screenshots/ipad/player-pt.png" alt="Djubi Player iPad" />
-              </div>
-            </div>
+        <div data-reveal>
+          <div class="tv-stage">
+            <img src="assets/screenshots/tvos/en-US/01-player.png" data-src-en="assets/screenshots/tvos/en-US/01-player.png" data-src-pt="assets/screenshots/tvos/pt-PT/01-player.png" data-alt-en="Djubi Player controls and programme information on Apple TV" data-alt-pt="Controlos e informações do programa no Djubi Player para Apple TV" alt="Djubi Player controls and programme information on Apple TV" />
           </div>
-        </div>
-      </section>
-
-      <!-- Stats Bar -->
-      <section class="stats-bar">
-        <div class="container">
-          <div class="stats-grid" data-reveal>
-            <div class="stat-item">
-              <div class="stat-value">50K+</div>
-              <div class="stat-label" data-lang="en_US">Channels supported</div>
-              <div class="stat-label" data-lang="pt_PT">Canais suportados</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-value">120fps</div>
-              <div class="stat-label" data-lang="en_US">Smooth scrolling</div>
-              <div class="stat-label" data-lang="pt_PT">Scroll fluído</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-value">9</div>
-              <div class="stat-label" data-lang="en_US">Simultaneous streams</div>
-              <div class="stat-label" data-lang="pt_PT">Streams simultâneos</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-value">2</div>
-              <div class="stat-label" data-lang="en_US">Playback engines</div>
-              <div class="stat-label" data-lang="pt_PT">Motores de reprodução</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Features Section -->
-      <section class="section">
-        <div class="container">
-          <div class="section-header" data-reveal>
-            <span class="eyebrow" data-lang="en_US">Key Features</span>
-            <span class="eyebrow" data-lang="pt_PT">Funcionalidades</span>
-            <h2 data-lang="en_US">Everything you need for professional IPTV</h2>
-            <h2 data-lang="pt_PT">Tudo o que precisa para IPTV profissional</h2>
-            <p data-lang="en_US">
-              Built from the ground up with AppKit/SwiftUI for the most fluid experience on Apple platforms.
-            </p>
-            <p data-lang="pt_PT">
-              Construído de raiz com AppKit/SwiftUI para a experiência mais fluída em plataformas Apple.
-            </p>
-          </div>
-
-          <div class="features-grid">
-            <!-- Feature 1 -->
-            <article class="feature-card" data-reveal>
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-                </svg>
-              </div>
-              <h3 data-lang="en_US">Extreme Performance</h3>
-              <h3 data-lang="pt_PT">Performance Extrema</h3>
-              <p data-lang="en_US">Browse 50,000+ channels with smooth 120fps scrolling and instant FTS5 search. No lag, ever.</p>
-              <p data-lang="pt_PT">Navegue em 50.000+ canais com scroll a 120fps e pesquisa FTS5 instantânea. Sem lag, sempre.</p>
-            </article>
-
-            <!-- Feature 2 -->
-            <article class="feature-card" data-reveal data-reveal-delay="100">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                  <line x1="8" y1="21" x2="16" y2="21"/>
-                  <line x1="12" y1="17" x2="12" y2="21"/>
-                </svg>
-              </div>
-              <h3 data-lang="en_US">Multi-View Mode</h3>
-              <h3 data-lang="pt_PT">Modo Multi-View</h3>
-              <p data-lang="en_US">Watch up to 9 channels simultaneously with customizable grid layouts. Never miss a moment.</p>
-              <p data-lang="pt_PT">Assista até 9 canais simultaneamente com layouts personalizáveis. Não perca nenhum momento.</p>
-            </article>
-
-            <!-- Feature 3 -->
-            <article class="feature-card" data-reveal data-reveal-delay="200">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"/>
-                  <polyline points="12 6 12 12 16 14"/>
-                </svg>
-              </div>
-              <h3 data-lang="en_US">Full EPG Support</h3>
-              <h3 data-lang="pt_PT">EPG Completo</h3>
-              <p data-lang="en_US">Stay organized with automatic XMLTV mapping and a beautiful, interactive program guide.</p>
-              <p data-lang="pt_PT">Mantenha-se organizado com mapeamento XMLTV automático e um guia de programas interativo.</p>
-            </article>
-
-            <!-- Feature 4 -->
-            <article class="feature-card" data-reveal>
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"/>
-                  <circle cx="12" cy="12" r="4"/>
-                  <line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/>
-                  <line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/>
-                  <line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/>
-                  <line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/>
-                </svg>
-              </div>
-              <h3 data-lang="en_US">PVR Recording</h3>
-              <h3 data-lang="pt_PT">Gravação PVR</h3>
-              <p data-lang="en_US">Schedule and record live streams directly to your local storage with built-in conflict detection.</p>
-              <p data-lang="pt_PT">Agende e grave streams diretamente para armazenamento local com deteção de conflitos.</p>
-            </article>
-
-            <!-- Feature 5 -->
-            <article class="feature-card" data-reveal data-reveal-delay="100">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
-                </svg>
-              </div>
-              <h3 data-lang="en_US">iCloud Sync</h3>
-              <h3 data-lang="pt_PT">Sincronização iCloud</h3>
-              <p data-lang="en_US">Your favorites and watch history stay perfectly in sync across your Mac, iPhone, and iPad.</p>
-              <p data-lang="pt_PT">Os seus favoritos e histórico sincronizados perfeitamente entre Mac, iPhone e iPad.</p>
-            </article>
-
-            <!-- Feature 6 -->
-            <article class="feature-card" data-reveal data-reveal-delay="200">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-                </svg>
-              </div>
-              <h3 data-lang="en_US">Privacy & Security</h3>
-              <h3 data-lang="pt_PT">Privacidade e Segurança</h3>
-              <p data-lang="en_US">Protect your viewing with secure Parental Controls using FaceID, TouchID, or a custom PIN.</p>
-              <p data-lang="pt_PT">Proteja a sua visualização com Controlos Parentais seguros via FaceID, TouchID ou PIN.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Multi-View Feature -->
-      <section class="section">
-        <div class="container">
-          <div class="feature-large" data-reveal>
-            <div class="feature-large-content">
-              <span class="eyebrow" data-lang="en_US">Multi-View</span>
-              <span class="eyebrow" data-lang="pt_PT">Multi-View</span>
-              <h3 data-lang="en_US">Watch everything at once</h3>
-              <h3 data-lang="pt_PT">Assista a tudo de uma vez</h3>
-              <p data-lang="en_US">
-                Perfect for sports fans who want to watch multiple games simultaneously. Customize your grid layout from 2 to 9 streams and switch focus instantly.
-              </p>
-              <p data-lang="pt_PT">
-                Perfeito para fãs de desporto que querem assistir a múltiplos jogos simultaneamente. Personalize o layout de 2 a 9 streams e mude o foco instantaneamente.
-              </p>
-              <div class="feature-list">
-                <div class="feature-list-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"/>
-                  </svg>
-                  <span data-lang="en_US">Up to 9 simultaneous streams</span>
-                  <span data-lang="pt_PT">Até 9 streams simultâneos</span>
-                </div>
-                <div class="feature-list-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"/>
-                  </svg>
-                  <span data-lang="en_US">Customizable grid layouts</span>
-                  <span data-lang="pt_PT">Layouts de grid personalizáveis</span>
-                </div>
-                <div class="feature-list-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"/>
-                  </svg>
-                  <span data-lang="en_US">One-click focus switching</span>
-                  <span data-lang="pt_PT">Troca de foco com um clique</span>
-                </div>
-              </div>
-            </div>
-            <div class="feature-large-visual">
-              <div class="integrated-app-window" style="transform: perspective(1000px) rotateY(-5deg);">
-                <div class="window-chrome">
-                  <div class="window-dots">
-                    <span class="dot red"></span>
-                    <span class="dot yellow"></span>
-                    <span class="dot green"></span>
-                  </div>
-                  <div class="window-title">Multi-View</div>
-                </div>
-                <div class="window-content">
-                  <img src="assets/screenshots/mac/multiview-en.png" data-src-en="assets/screenshots/mac/multiview-en.png" data-src-pt="assets/screenshots/mac/multiview-pt.png" alt="Multi-View in action" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Playback Engines -->
-      <section class="section">
-        <div class="container">
-          <div class="feature-large reverse" data-reveal>
-            <div class="feature-large-content">
-              <span class="eyebrow" data-lang="en_US">Playback</span>
-              <span class="eyebrow" data-lang="pt_PT">Reprodução</span>
-              <h3 data-lang="en_US">Professional-grade engines</h3>
-              <h3 data-lang="pt_PT">Motores de nível profissional</h3>
-              <p data-lang="en_US">
-                Toggle between VLCKit and AVPlayer engines for maximum compatibility with any stream format. Automatic fallback ensures uninterrupted viewing.
-              </p>
-              <p data-lang="pt_PT">
-                Alterne entre motores VLCKit e AVPlayer para máxima compatibilidade com qualquer formato de stream. Fallback automático garante visualização ininterrupta.
-              </p>
-              <div class="feature-list">
-                <div class="feature-list-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"/>
-                  </svg>
-                  <span data-lang="en_US">VLCKit for broad format support</span>
-                  <span data-lang="pt_PT">VLCKit para amplo suporte de formatos</span>
-                </div>
-                <div class="feature-list-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"/>
-                  </svg>
-                  <span data-lang="en_US">AVPlayer for native Apple integration</span>
-                  <span data-lang="pt_PT">AVPlayer para integração nativa Apple</span>
-                </div>
-              </div>
-            </div>
-            <div class="feature-large-visual">
-              <div class="integrated-app-window" style="transform: perspective(1000px) rotateY(5deg);">
-                <div class="window-chrome">
-                  <div class="window-dots">
-                    <span class="dot red"></span>
-                    <span class="dot yellow"></span>
-                    <span class="dot green"></span>
-                  </div>
-                  <div class="window-title">Playback Engine</div>
-                </div>
-                <div class="window-content">
-                  <img src="assets/screenshots/mac/player-en.png" data-src-en="assets/screenshots/mac/player-en.png" data-src-pt="assets/screenshots/mac/player-pt.png" alt="Playback interface" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Platforms Section -->
-      <section class="section">
-        <div class="container">
-          <div class="section-header" data-reveal>
-            <span class="eyebrow" data-lang="en_US">Platforms</span>
-            <span class="eyebrow" data-lang="pt_PT">Plataformas</span>
-            <h2 data-lang="en_US">Available on all your Apple devices</h2>
-            <h2 data-lang="pt_PT">Disponível em todos os seus dispositivos Apple</h2>
-          </div>
-
-          <div class="platform-grid">
-            <!-- macOS -->
-            <article class="platform-card" data-reveal>
-              <div class="platform-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="3" width="20" height="14" rx="2"/>
-                  <path d="M8 21h8"/>
-                  <path d="M12 17v4"/>
-                </svg>
-              </div>
-              <h3>macOS</h3>
-              <p data-lang="en_US">Universal build for Apple Silicon and Intel machines. Requires macOS 14 Sonoma or later.</p>
-              <p data-lang="pt_PT">Build universal para Apple Silicon e Intel. Requer macOS 14 Sonoma ou posterior.</p>
-              <button class="btn accent" style="margin-top: var(--space-lg); opacity: 0.6; cursor: not-allowed;" disabled>
-                <span data-lang="en_US">Coming Soon - Under Review</span>
-                <span data-lang="pt_PT">Em Breve - Sob Revisão</span>
-                <span class="btn-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="10"/>
-                    <polyline points="12 6 12 12 16 14"/>
-                  </svg>
-                </span>
-              </button>
-            </article>
-
-            <!-- iOS / iPadOS -->
-            <article class="platform-card" data-reveal data-reveal-delay="100">
-              <div class="platform-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16z"/>
-                  <path d="M12 6v6l4 2"/>
-                </svg>
-              </div>
-              <h3>iOS / iPadOS</h3>
-              <p data-lang="en_US">Native experience for iPhone and iPad. Synchronized settings and iCloud integration.</p>
-              <p data-lang="pt_PT">Experiência nativa para iPhone e iPad. Definições sincronizadas e integração iCloud.</p>
-              <a class="btn" href="https://apps.apple.com/app/djubi-player-iptv-m3u/id6763816344" target="_blank" rel="noopener" style="margin-top: var(--space-lg); background: #000; color: #fff; border: 1px solid rgba(255,255,255,0.1);">
-                <span data-lang="en_US">App Store</span>
-                <span data-lang="pt_PT">App Store</span>
-                <span class="btn-icon">
-                  <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.1 2.48-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .76-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.36 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                  </svg>
-                </span>
-              </a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- CTA Section -->
-      <section class="cta-section">
-        <div class="container">
-          <div class="cta-content" data-reveal>
-            <h2 data-lang="en_US">Ready to elevate your streaming?</h2>
-            <h2 data-lang="pt_PT">Pronto para elevar o seu streaming?</h2>
-            <p data-lang="en_US">
-              Download Djubi Player now and experience IPTV the way it should be. Fast, beautiful, and native.
-            </p>
-            <p data-lang="pt_PT">
-              Transfira o Djubi Player agora e experimente IPTV como deve ser. Rápido, bonito e nativo.
-            </p>
-            <div class="hero-actions">
-              <a class="btn accent" href="downloads.html">
-                <span data-i18n="ctaDownload"></span>
-                <span class="btn-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                    <polyline points="7 10 12 15 17 10"/>
-                    <line x1="12" y1="15" x2="12" y2="3"/>
-                  </svg>
-                </span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-brand">
-            <img src="public/logo.svg" alt="Djubi" />
-            <span data-i18n="brandName"></span>
-          </div>
-          <p class="footer-text" data-i18n="footerText"></p>
-          <div class="footer-links">
-            <a href="privacy.html" data-i18n="navPrivacy"></a>
-            <a href="support.html" data-i18n="navSupport"></a>
-            <a href="https://github.com/costa0910/djubi-player" target="_blank" rel="noopener">GitHub</a>
-          </div>
+          <div class="status-label"><span data-lang="en_US">Beta available · App Store review pending</span><span data-lang="pt_PT">Beta disponível · Em análise na App Store</span></div>
         </div>
       </div>
-    </footer>
+    </section>
 
-    <script src="assets/js/main.js"></script>
-  </body>
+    <div class="truth-strip">
+      <div><strong>M3U · M3U8</strong><span data-lang="en_US">Playlist files and URLs</span><span data-lang="pt_PT">Ficheiros de playlist e endereços URL</span></div>
+      <div><strong>Xtream Codes API</strong><span data-lang="en_US">Supported source type</span><span data-lang="pt_PT">Tipo de fonte suportado</span></div>
+      <div><strong>XMLTV</strong><span data-lang="en_US">Electronic programme guide</span><span data-lang="pt_PT">Guia eletrónico de programação</span></div>
+      <div><strong>Apple Player · VLC</strong><span data-lang="en_US">Two playback engines</span><span data-lang="pt_PT">Dois motores de reprodução</span></div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow" data-lang="en_US">Built for real libraries</span><span class="eyebrow" data-lang="pt_PT">Pensado para grandes coleções</span>
+          <h2 data-lang="en_US">The essentials, without getting in your way.</h2><h2 data-lang="pt_PT">O essencial, sem complicações.</h2>
+          <p data-lang="en_US">Fast navigation, clear programme information, and flexible playback across the Apple devices you already use.</p><p data-lang="pt_PT">Navegação rápida, informação clara e reprodução flexível nos dispositivos Apple que já utiliza.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal><span class="number">01</span><h3 data-lang="en_US">Large playlists</h3><h3 data-lang="pt_PT">Playlists extensas</h3><p data-lang="en_US">Search and browse substantial channel libraries with categories that keep everything manageable.</p><p data-lang="pt_PT">Pesquise e explore coleções extensas com categorias que mantêm tudo organizado.</p></article>
+          <article class="feature-card" data-reveal><span class="number">02</span><h3>TV Guide / XMLTV</h3><p data-lang="en_US">See what is on now and next with programme schedules from your XMLTV source.</p><p data-lang="pt_PT">Veja o que está a dar agora e a seguir com a programação fornecida pela sua fonte XMLTV.</p></article>
+          <article class="feature-card" data-reveal><span class="number">03</span><h3>Multi-View</h3><p data-lang="en_US">Keep an eye on multiple live streams in a single, flexible viewing space.</p><p data-lang="pt_PT">Acompanhe várias transmissões em direto numa única vista flexível.</p></article>
+          <article class="feature-card" data-reveal><span class="number">04</span><h3 data-lang="en_US">Recording</h3><h3 data-lang="pt_PT">Gravação</h3><p data-lang="en_US">Record supported live streams for later viewing, subject to your provider and device capabilities.</p><p data-lang="pt_PT">Grave transmissões em direto compatíveis para ver mais tarde, consoante o fornecedor e o dispositivo.</p></article>
+          <article class="feature-card" data-reveal><span class="number">05</span><h3 data-lang="en_US">Favorites & history</h3><h3 data-lang="pt_PT">Favoritos e histórico</h3><p data-lang="en_US">Return to the channels you care about, with recent activity close at hand.</p><p data-lang="pt_PT">Regresse aos canais que lhe interessam, com a atividade recente sempre à mão.</p></article>
+          <article class="feature-card" data-reveal><span class="number">06</span><h3>iCloud & AirPlay</h3><p data-lang="en_US">Keep supported app data in sync and send compatible playback to nearby screens.</p><p data-lang="pt_PT">Mantenha os dados compatíveis da app sincronizados e transmita conteúdos para ecrãs próximos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container hero-grid">
+        <div class="tv-stage" data-reveal><img src="assets/screenshots/tvos/en-US/02-library.png" data-src-en="assets/screenshots/tvos/en-US/02-library.png" data-src-pt="assets/screenshots/tvos/pt-PT/02-library.png" data-alt-en="Channel categories and search in Djubi for Apple TV" data-alt-pt="Categorias de canais e pesquisa no Djubi para Apple TV" alt="Channel categories and search in Djubi for Apple TV" /></div>
+        <div data-reveal>
+          <span class="eyebrow">Apple TV</span>
+          <h2 data-lang="en_US">Made for the remote—and the sofa.</h2><h2 data-lang="pt_PT">Criado para o comando — e para o sofá.</h2>
+          <p class="lead" data-lang="en_US">Remote-first navigation puts categories, search, the TV Guide, recordings, Multi-View, player controls, favorites, history, parental PIN, and iCloud sync within easy reach.</p>
+          <p class="lead" data-lang="pt_PT">A navegação pensada para o comando coloca categorias, pesquisa, Guia de TV, gravações, Multi-View, controlos, favoritos, histórico, PIN parental e iCloud ao seu alcance.</p>
+          <p data-lang="en_US">Use native tvOS text entry, or type comfortably with the Apple TV Remote on your iPhone or iPad.</p><p data-lang="pt_PT">Utilize a introdução de texto nativa do tvOS ou escreva comodamente com o Apple TV Remote no iPhone ou iPad.</p>
+          <div class="hero-actions"><a class="button accent" href="https://testflight.apple.com/join/UTPxwhjm" target="_blank" rel="noopener"><span data-lang="en_US">Join the public beta</span><span data-lang="pt_PT">Aderir à beta pública</span></a><a class="button secondary" href="downloads.html#apple-tv"><span data-lang="en_US">Apple TV details</span><span data-lang="pt_PT">Detalhes da Apple TV</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="container cta-panel" data-reveal>
+        <h2 data-lang="en_US">Bring your playlists to every screen.</h2><h2 data-lang="pt_PT">Leve as suas playlists a todos os ecrãs.</h2>
+        <p data-lang="en_US">Djubi is player software only. It does not provide channels, subscriptions, or media. Add only sources you are authorized to use.</p><p data-lang="pt_PT">O Djubi é apenas software de reprodução. Não fornece canais, subscrições nem conteúdos. Adicione apenas fontes que está autorizado a utilizar.</p>
+        <div class="hero-actions"><a class="button accent" href="https://apps.apple.com/app/djubi-player-iptv-m3u/id6763816344" target="_blank" rel="noopener"><span data-lang="en_US">View on the App Store</span><span data-lang="pt_PT">Ver na App Store</span></a><a class="button secondary" href="screenshots.html"><span data-lang="en_US">Explore the app</span><span data-lang="pt_PT">Explorar a app</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
