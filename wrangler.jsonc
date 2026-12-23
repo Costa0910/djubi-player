@@ -2,13 +2,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "djubi-player",
   "compatibility_date": "2026-04-26",
-  "observability": {
-    "enabled": true
-  },
-  "assets": {
-    "directory": "."
-  },
-  "compatibility_flags": [
-    "nodejs_compat"
-  ]
+  "observability": { "enabled": true },
+  // Pushing main deploys this (Workers Builds). Only what is inside www/ is published.
+  "assets": { "directory": "./www", "html_handling": "auto-trailing-slash" },
+  "routes": [{ "pattern": "djubi.app", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
 }
